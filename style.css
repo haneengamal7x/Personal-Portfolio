@@ -6,16 +6,15 @@
     padding: 0;
     box-sizing: border-box;
     font-family: Arial, sans-serif;
-    scroll-behavior: smooth; /* للتنقل السلس بين الأقسام عند الضغط على القائمة */
+    scroll-behavior: smooth;
 }
 
 body {
-    background-color: #0F172A; /* الخلفية الداكنة الرئيسية */
-    color: #FFFFFF;            /* لون النص */
+    background-color: #0F172A;
+    color: #FFFFFF;
     line-height: 1.6;
 }
 
-/* التنسيق العام للكونتينر والأقسام */
 .container {
     max-width: 1000px;
     margin: 0 auto;
@@ -37,12 +36,11 @@ body {
 }
 
 .section-title span {
-    color: #38BDF8; /* اللون السماوي الأنيق */
+    color: #38BDF8;
 }
 
-/* الكروت القابلة لإعادة الاستخدام */
 .card {
-    background-color: #1E293B; /* لون الكروت */
+    background-color: #1E293B;
     padding: 25px;
     border-radius: 10px;
     border: 1px solid #334155;
@@ -50,7 +48,7 @@ body {
 }
 
 .card:hover {
-    transform: translateY(-5px); /* تأثير ارتفاع بسيط عند الوقوف بالماوس */
+    transform: translateY(-5px);
 }
 
 /* ==========================================
@@ -140,7 +138,6 @@ body {
     gap: 15px;
 }
 
-/* أزرار التحميل والتواصل */
 .btn {
     padding: 10px 20px;
     border-radius: 6px;
@@ -188,7 +185,6 @@ body {
     gap: 20px;
 }
 
-/* شريط المهارات */
 .skill-item {
     margin-top: 12px;
 }
@@ -217,7 +213,6 @@ body {
 .fill-75 { width: 75%; }
 .fill-70 { width: 70%; }
 
-/* التاجز Tools Tags */
 .tags {
     display: flex;
     flex-wrap: wrap;
@@ -282,6 +277,18 @@ body {
     gap: 15px;
 }
 
+.cert-card.flex-column {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.cert-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+}
+
 .cert-icon {
     font-size: 1.5rem;
     color: #38BDF8;
@@ -300,6 +307,20 @@ body {
 .highlight {
     color: #38BDF8;
     margin: 5px 0;
+}
+
+.cert-image-container {
+    margin-top: 15px;
+    width: 100%;
+    text-align: center;
+}
+
+.cert-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    object-fit: cover;
 }
 
 /* ==========================================
@@ -366,6 +387,6 @@ footer {
         justify-content: center;
     }
     .nav-links {
-        display: none; /* إخفاء القائمة في الشاشات الصغرى للتبسيط */
+        display: none;
     }
 }
